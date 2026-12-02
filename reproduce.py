@@ -31,11 +31,6 @@ def verify():
  assert confusion==recovery['confusion'] and len(recovery['records'])==80
  c=json.loads((R/'analysis/counterexamples.json').read_text());H,U,poles=map(np.array,[c['H'],c['U'],c['poles']])
  B=np.array([H@np.diag(poles**k)@U for k in c['delay']]);np.testing.assert_allclose(B,c['B'],rtol=1e-12,atol=1e-12)
- with zipfile.ZipFile(R/'editable_figures/concept_figures_bilingual.pptx') as z:
-  slides=[n for n in z.namelist() if n.startswith('ppt/slides/slide') and n.endswith('.xml')]
-  assert len(slides)==4
-  assert not any(n.startswith('ppt/media/') for n in z.namelist()),'Raster or other embedded media in concept deck'
-  assert all(b'<p:pic>' not in z.read(n) for n in slides)
  expected=json.loads((R/'analysis/provenance.json').read_text())['data_sha256']
  assert hashlib.sha256((R/'public_data/block_observations.csv').read_bytes()).hexdigest()==expected
  manifest=R/'release_manifest.json';hashes_checked=0
@@ -44,19 +39,13 @@ def verify():
    assert hashlib.sha256((R/name).read_bytes()).hexdigest()==digest,'Changed release file: '+name
    hashes_checked+=1
  run('analysis/check_numerics.py')
- report=dict(fitted_models_checked=len(fits),heldout_prediction_max_error=max_prediction_error,participant_score_max_error=max_score_error,recovery_instances=len(recovery['records']),recovery_confusion_verified=True,concept_slides=4,concept_embedded_media=0,data_sha256=expected,release_hashes_checked=hashes_checked)
+ report=dict(fitted_models_checked=len(fits),heldout_prediction_max_error=max_prediction_error,participant_score_max_error=max_score_error,recovery_instances=len(recovery['records']),recovery_confusion_verified=True,data_sha256=expected,release_hashes_checked=hashes_checked)
  print(json.dumps(report,indent=2));return report
-def figures():
- run('public_data/fetch_localization.py')
- sys.path.insert(0,str(R/'analysis'))
- from validate import counterexamples
- counterexamples();run('analysis/calibration_stress.py');run('analysis/localization.py');run('analysis/plots.py')
-def manuscripts():run('build.py');run('compile.py')
 if __name__=='__main__':
- parser=argparse.ArgumentParser();parser.add_argument('--mode',choices=['verify','figures','manuscripts','full'],default='verify');args=parser.parse_args()
- if args.mode=='verify':verify()
- elif args.mode=='figures':figures()
- elif args.mode=='manuscripts':manuscripts()
- else:
-  for script in ['analysis/validate.py','analysis/recovery.py','analysis/optimization_audit.py','analysis/check_numerics.py']:run(script)
-  figures();manuscripts()
+ parser=argparse.ArgumentParser()
+ parser.add_argument('--mode',choices=['verify','full'],default='verify')
+ args=parser.parse_args()
+ if args.mode=='full':
+  for script in ['public_data/fetch_localization.py','analysis/validate.py','analysis/recovery.py','analysis/optimization_audit.py','analysis/calibration_stress.py','analysis/localization.py']:
+   run(script)
+ verify()

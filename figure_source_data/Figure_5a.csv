@@ -1,0 +1,5 @@
+generator,shared_one,separate_one,shared_two_mixed,separate_two
+shared_one,7,6,5,2
+separate_one,6,4,6,4
+shared_two_mixed,0,0,15,5
+separate_two,0,0,5,15

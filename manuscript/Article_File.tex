@@ -1,0 +1,238 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,headheight=15pt]{geometry}
+\usepackage{fontspec}
+\usepackage{float,needspace}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{TeX Gyre Heros}}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,tabularx,longtable,caption,xcolor,fancyhdr,enumitem,placeins}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=teal!55!black,citecolor=teal!55!black,urlcolor=teal!55!black]{hyperref}
+\definecolor{navy}{HTML}{193447}
+\definecolor{pale}{HTML}{EDF4F5}
+\usepackage{titlesec}
+\titleformat{\section}{\large\sffamily\bfseries\color{navy}}{}{0em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\raggedbottom
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\renewcommand{\topfraction}{.95}\renewcommand{\bottomfraction}{.85}\renewcommand{\textfraction}{.05}\renewcommand{\floatpagefraction}{.75}
+\renewcommand{\arraystretch}{1.16}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily EVIDENCE TO EXPERIMENT}\fancyhead[R]{\small\sffamily 18 November 2026}\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\graphicspath{{figures/}}
+\newcounter{boxnum}
+\newcommand{\boxlabel}{Box}
+\usepackage[mathlines]{lineno}
+\setlength{\linenumbersep}{8pt}
+\renewcommand\linenumberfont{\normalfont\tiny\sffamily}
+\begin{document}\runninglinenumbers
+{\small\sffamily\color{navy} PERSPECTIVE | EVIDENCE SYNTHESIS}\par\medskip
+{\LARGE\bfseries\raggedright Shared and separable motor learning: reconciling transfer, dissociation and error attribution\par}\bigskip
+{\normalsize JiaHao Wu, XinYan DING and Long Zeng\par}
+{\small Tsinghua Shenzhen International Graduate School, Tsinghua University, Shenzhen, China\par}\medskip
+\hypersetup{pdfauthor={JiaHao Wu; XinYan DING; Long Zeng}}
+{\small Correspondence: Long Zeng, \href{mailto:zenglong@sz.tsinghua.edu.cn}{zenglong@sz.tsinghua.edu.cn}\par}\medskip
+\section{Abstract}
+Learning to counter a sideways push can change how the arm responds when a cursor suddenly jumps. If the effect of practice fades sooner for correction, do the two responses rely on different memories? Our simulation shows how shared learning can produce this pattern when correction draws more heavily on the part that fades quickly. Across two human studies, accounting for both short-lived and lasting effects improved predictions mainly for force applied in advance. We propose testing competing explanations by asking each to predict both forces after a delay withheld from model fitting.
+
+\section{The problem revealed by a force field}
+Imagine reaching straight ahead while a robot pushes the hand to the right. With practice, a person starts to push left in anticipation. Now suppose the cursor jumps right midway through a reach. The person already knows how to correct such a jump. What practice can change is the extra force exerted in response to it. Experiments on learned arm dynamics show that experience acquired in preparing a movement can also shape the response to a disturbance. \cite{wagner2008,maeda2018} Suppose that after a break much of the anticipatory compensation remains, but the correction is nearly back to its pretraining level. Two memories that fade at different rates could give that result. So could two actions drawing on the same lasting and short-lived effects of practice, if the correction draws more heavily on the short-lived effect (Fig.~\ref{fig:six3}). \cite{smith2006}
+
+How could we tell these accounts apart? Coltman and Gribble found a link during training: in 35 participants, the triceps response 50--100 ms after a stretch tracked the fast component estimated from anticipatory force. \cite{coltman2020} This finding identifies a candidate for what might fade first. To test it after training, both accounts should predict how much of each force remains at a delay neither has seen. They may assign different amplitudes to the two forces. The question is whether using the same decay rates for both yields accurate predictions, or whether each force needs its own rates.
+
+A delay test follows what practice leaves in two actions. To interpret it, we also need to know what the person practised. The discrepancy seen on the screen and the displacement felt in the arm can teach different things. Either source of learning might later affect both preparation and correction. Distinguishing the source of learning from the action used to measure it makes sense of findings that otherwise appear to conflict. \cite{hayashi2020,yousif2012,coin2021}
+
+
+
+Figure~\ref{fig:six1} places four experiments along this distinction. The first asks where learning transfers. The others ask how its expression depends on the sequence of disturbances, the sensory evidence available during practice and the information available at test.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{Figure_1.pdf}
+\caption{Four experiments locate different forms of coupling. Read each sector from its manipulation to the measured response and the inference at the outer edge. Force-field transfer tests access across outputs, perturbation history tests the conditions for dissociation, opposing sensory errors test acquisition by channel, and hand visibility tests what contributes to localization. The illustrated responses are schematic.}\label{fig:six1}\end{figure}
+
+\section{How the evidence map was constructed}
+We built the evidence map around those questions. We selected human upper-limb studies that paired responses, manipulated a condition relevant to learning or tested a competing account. For each contrast we recorded what changed, what was measured, what the comparison established and which further observation could distinguish the remaining explanations. Computational studies supplied alternatives that make explicit predictions. The supplementary atlas traces eight claims to supporting and conflicting evidence, including results on target error, uncertainty, attention and perception. Its search log covers the 17 November 2026 update and three targeted checks on 19 November. We use version 1 of the reviewed preprint by Makino et al. \cite{makino2026}
+
+The meaning of a comparison depends on when the response was measured. A muscle response 50--100 ms after stretch, a visually evoked force 251--350 ms after a cursor displacement and an aftereffect on the next reach sample different events. \cite{cluff2013,maeda2018,kasuga2015} We therefore compare what each design reveals about learning, retaining its original timing and controls. The first set of experiments illustrates why those controls matter even for a familiar observation: a correction changes after practice.
+
+\section{Transfer establishes cross-output access to learned dynamics}
+Wagner and Smith showed that corrective responses incorporated learned force-field dynamics. Maeda and colleagues provided a complementary manipulation of the arm itself: shoulder fixation reduced the shoulder commands required for voluntary elbow movements, and this learning transferred to long-latency responses measured with the shoulder free. Training perturbation responses subsequently transferred in the reverse direction to voluntary reaching. Cluff and Scott measured load-specific changes in long-latency responses while controlling muscle activation at a probe target. These experiments support a robust common statement: experience acquired in one control setting changes how another setting responds to limb dynamics. \cite{wagner2008,maeda2018,maeda2020,cluff2013}
+
+What must an account of transfer explain? A common estimate of arm dynamics could guide both actions. Alternatively, distinct pathways could exchange an update or learn from the same error. A recurrent controller offers a third possibility: feedback during practice could shape the policy that generates both responses. Such a controller has reproduced several behavioural and neural features of learning. \cite{feulner2025} If these accounts predict the same practiced reach, the informative test is how each predicts the two responses when the conditions change.
+
+A cue given at test is one such change. In the COIN framework, the context a person infers helps determine which memory is updated and which is expressed. Its evoked-recovery experiments illustrate the role of retrieval. \cite{coin2021} One can therefore cross the cue present during practice with the cue present at test. If changing only the test cue alters the first error-free response, the cue affects how learning is expressed. If the training cue still matters under a common test cue, the difference could have arisen during acquisition, retention or a lasting recalibration of perceived position.
+
+Figure~\ref{fig:six2} shows how to measure transfer when the hand travels straight. A mechanical channel records the sideways force exerted against its wall. On a different probe, the target stays still and the cursor jumps sideways. The ensuing hand force measures the correction (180--230 ms in our primary analysis). These visual probes and the muscle response to mechanical stretch sample different feedback pathways and time windows. \cite{coltman2020,franklin2021,franklin2023}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{Figure_2.pdf}
+\caption{Two force probes after matched training. a, The schematic planar robot applies a lateral field during reaching. Abrupt and gradual schedules vary how the field is introduced. b, Parallel channel walls constrain the reach; the lateral force on the wall measures prepared compensation. c, A visual cursor jump evokes a corrective hand force in the opposite direction. In the public force-field comparison the primary measurement window was 180–230 ms.}\label{fig:six2}\end{figure}
+
+\section{Dissociation identifies the conditions of coupling}
+One way to change conditions is to keep the number of disturbances fixed and change their sequence. Yousif and Diedrichsen matched the counts of exposure-trial types. A consistent sequence changed the structure of both feedforward and feedback responses. An inconsistent sequence changed the feedback response without a corresponding feedforward change. \cite{yousif2012} Thus, the same counts can yield a different pattern of transfer. The sequence could affect which memory is retrieved, which action is updated or how much of the preceding disturbance is still retained.
+
+The sequence determines which errors recur. Visibility determines when they can be used. During mirror-reversed reaching, Kasuga et al. found that seeing the endpoint favoured feedforward performance, whereas continuous vision more strongly attenuated inappropriate corrections. \cite{kasuga2015} Mirror reversal changes which direction of correction is useful, and the visually evoked force was recorded later than the stretch responses described above. Comparing the results therefore requires matching exposure and baseline performance and specifying which response each test samples.
+
+Timescale adds a further distinction. Crevecoeur and colleagues observed field-specific adjustment during ongoing movements exposed to unanticipated dynamics. Such within-movement adaptation can improve an endpoint before a persistent next-trial change is established. A paired design therefore asks both whether the current correction changes and what survives into a subsequent probe. Delay-resolved tests then distinguish transient control adjustment from slower retention processes. \cite{crevecoeur2020}
+
+\section{Error attribution depends on the candidate cause}
+Whether a disturbance should guide the next reach depends partly on what the person thinks caused it. A slipped cursor, a recurring push and a newly loaded object all have external causes, yet they call for different adjustments. Even a deviation attributed to the arm could reflect either a one-off execution error or a lasting change in the arm. Berniker and Kording showed how inferences about the body and the world yield different predictions for transfer. Wei and Kording related sensitivity to an error to its inferred relevance. \cite{berniker2008,wei2009} This distinction helps explain why identifying an external cause can have different consequences across experiments.
+
+Gastrock and colleagues revealed a visuomotor rotation through cursor jumps or hand visibility. Aftereffects decreased, while the hand-view active-minus-passive localization estimate was near zero and proprioceptive recalibration persisted; the direct control-versus-hand-view report contrast remained uncertain. This identifies component-selective consequences of revealing a display distortion. Hand visibility simultaneously changes available sensory information, so a cue-only manipulation with matched visibility supplies the next useful contrast. \cite{external2020}
+
+Kim and colleagues compared externally imposed rotations with matched internally generated movement errors and found greater adaptation to the externally imposed errors. Here the internal category was movement variability, and the proposed causal-inference model estimated whether an external perturbation had occurred. Together, these findings support a conditional synthesis: learning depends on which latent cause the evidence supports and which behavioural component is measured. The prediction ``external attribution reduces learning'' loses the distinctions needed to explain both experiments. A stronger test crosses source credibility with persistence while matching physical and perceived error, then measures perceptual and motor consequences separately. \cite{piece2025}
+
+\section{Sensory-specific learning can support shared control outputs}
+One way to distinguish what the learner attributes to the display from what they attribute to the arm is to set vision and proprioception in conflict. Hayashi and colleagues varied the two errors independently, sometimes in opposite directions. The nonlinear aftereffects and different learning trajectories supported distinct sensory memories with interacting error processing. \cite{hayashi2020} This answers a question about what is learned from each sense. Either memory could subsequently contribute to both a planned reach and a correction, consistent with the transfer seen in the force-field experiments.
+
+Hoffmann and colleagues brought the two dimensions into the same experiment. Scaling visual displacement during force perturbations changed online corrections more consistently than subsequent aftereffects, and instructions to control the hidden hand removed a residual visual influence on adaptation. The task goal affects how sensory evidence relates to correction and learning. A crossed target-by-reliability experiment should therefore calibrate perceived displacement separately and evaluate the untrained combinations with fixed learned parameters. \cite{hoffmann2023}
+
+How can we measure what the participant sensed as well as what the arm did? Izawa and Shadmehr found different sensory remapping after sensory-error and reward-driven learning. Gastrock et al. asked participants to locate their own hand after active and passive movements. \cite{izawa2011,external2020} Together these studies show what an endpoint alone misses. Interpreting the difference between the two reports then requires knowing how reliably and how strongly each reflects felt position and predicted movement.
+
+\section{What the integration adds}
+Taken together, the studies specify three choices an experimenter makes when measuring transfer. The imposed errors determine what the participant can learn from each sense (Hayashi et al.). The interval before testing determines how much of each short-lived or lasting effect remains (Smith et al.). The test cue can influence which of those effects is expressed (Heald et al.). Force-field studies add the choice of action: a participant can express what was learned in both a planned reach and a correction. \cite{hayashi2020,smith2006,coin2021,wagner2008,maeda2020} A change in transfer can therefore arise even when the two actions continue to use the same learned components.
+
+Consider a person who shows transfer immediately after practice but little transfer later. Did the waiting period change what was retained, or did the later test cue elicit a different response? Change the cue at a fixed delay to test how memory is expressed. Keep the cue fixed and vary the delay to test how the two actions retain the training effect.
+
+Table~\ref{tab:synthesis} gives the corresponding comparisons for time, context and perception. We develop the delay comparison first because it makes an otherwise hidden ambiguity visible in two measured forces.
+
+
+\section{Temporal mixtures resolve the apparent contradiction}
+Keep the test cue fixed and consider the simplest time-dependent example. Suppose a single sensory error leaves two effects, one lasting and one short-lived. Both contribute to both forces. If the corrective response draws more on the short-lived effect, the training-induced change in correction will fade sooner, even when the contribution assigned to each component stays fixed. \cite{hayashi2020,smith2006}
+
+Figure~\ref{fig:six3} shows the arithmetic. At each step without a new error, the slow component retains 90\% of its previous value and the fast component retains 70\%. These are model assumptions. For the first sensory input, both forces fall, yet the ratio of prepared to corrective force rises from 1.091 to 1.371 in four steps. For the second input it rises from 0.536 to 0.713 (Supplementary Methods SM1). A single decay factor multiplying both outputs would leave their ratio constant. The rising ratio rules out that simple description while leaving common fast and slow rates entirely possible.
+
+The activity between probes matters. Ingram and colleagues found in both object manipulation and force-field adaptation that movements in the trained context produced the greatest decay of the corresponding memory; movements in more distant contexts produced less. \cite{ingram2013} Define delay in seconds for rest and in movement count as well as seconds for active intervals. Within each comparison, match the intervening movements, their context and the feedback available during channel probes. \cite{unlearning2016} A separate arm can vary the intervening context while fixing the final probe: a change in retention under that manipulation would identify a context dependence that an output-specific decay rate could otherwise absorb.
+
+In the fixed-context experiment, both outputs must obey the same recurrence if they contain the same two temporal modes (Supplementary Methods SM1). This constraint concerns the response trajectories. A selective pathway intervention would be needed to locate the states that generate them.
+
+The practical question is therefore whether parameters estimated at some delays predict both force amplitudes at a new delay. Taking each force on a separate first probe after matched practice prevents the first measurement from changing the second.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{Figure_3.pdf}
+\caption{A rising force ratio with fixed readout weights. In the constructed model, the slow and fast components retain 0.9 and 0.7 of their values per error-free step. The areas show their contributions to each output for the first input. Their sum gives output amplitude in model units. Prepared and corrective outputs both decline, while the prepared-to-corrective ratio rises from 1.09 at step 0 to 1.37 at step 4. The drawings identify the readouts.}\label{fig:six3}\end{figure}
+
+\section{A joint explanation with explicit observables}
+The delay test holds the error and the test cue fixed. Experiments that change either one need a way to track where in learning that change takes effect. Consider a single reach: the person perceives an error, updates what they have learned, retains some of that update and uses it in a later action. For a small perturbation around a specified baseline, we can write these steps as
+\begin{equation}\Delta\mathbf y_{t+k}=H(q_{\mathrm{test}})A^kU(q_{\mathrm{train}})E(s)\mathbf e_t+\boldsymbol\epsilon.\label{eq:factor}\end{equation}
+The physical error $\mathbf e_t$ enters a sensory representation $E$, updates adaptive states through $U$, persists through $A$, and reaches the measured outputs through $H$. Sensory condition $s$, training context $q_{\mathrm{train}}$ and test context $q_{\mathrm{test}}$ can act at different stages. A visual-specific state and a proprioceptive-specific state may therefore learn differently while both contribute to compensation and correction. This local representation organizes the experimental contrasts; larger perturbations can require nonlinear input, state and output mappings.
+
+The same change in hand force can arise at several points in this sequence. At input, the learner may perceive a different error ($E$). On updating, an inferred cause may scale the whole update, or the learner may direct it to different states ($U$). At test, a cue may change how much each retained state contributes to force ($H$). Retention ($A$) governs what remains at each delay. Measuring force in a single condition gives the product of these factors. To distinguish their contributions we need an observation that samples one of them independently.
+
+This distinction determines where an extra measurement helps. A hand-position judgement can constrain the first stage if its sensitivity is known. Testing the same learned reach under two cues can constrain the last. The following experimental disagreements illustrate how to choose between these interventions.
+
+\section{The counterevidence changes the experiment}
+Consider a reach in which the cursor lands away from its expected position and misses the target. Does missing the target change how the arm automatically recalibrates, or does the person choose a different aim? Tsay et al. found that target error modulated implicit recalibration in the presence of sensory prediction error. Target flicker also attenuated learning. Oza et al. found an instruction-sensitive benefit of target error and attributed it to action selection. \cite{tsay2022,oza2024} To distinguish the accounts in one protocol, keep the cursor-error sequence fixed and vary target error and target flicker independently. Ask all participants where they aim, then measure the immediate aftereffect when feedback is removed and the aiming instruction is standardized. An effect of target error on this aftereffect would support an interaction with recalibration. A change in reported aim with a stable aftereffect would support a change in strategy.
+
+Two controls help interpret this comparison. Hewitson et al. observed shifts under uncertainty that were insensitive to the size and direction of error. Including positive, negative and zero errors separates such a shift from a change in sensitivity to error. Liddy et al. found that a concurrent attention task enhanced implicit adaptation and that contingent feedback sustained the effect. Measuring engagement and performance therefore matters when attributing a target-flicker effect to attention. Even with those controls, the same physical displacement may produce different perceived errors, as accounts based on proprioceptive realignment and perceptual prediction error illustrate. An independent hand-position report can test that possibility. \cite{uncertain2023,attention2026,premo2022,percept2026}
+
+\section{The temporal shape of a teaching signal is a decisive test}
+Once the error is specified, a second question concerns what carries information from one reach to the next. Does the person learn to reproduce the corrective command earlier on the next reach? Albert and Shadmehr compared muscle activity during a perturbed reach with the change on the next channel trial and found a scaled, temporally advanced relationship. Makino et al. varied the timing of visual errors within a channel. In their reviewed preprint, the learned response stayed aligned to movement onset, while the sustained holding response predicted its amplitude. \cite{albert2016,makino2026} The two tasks suggest a direct test of whether the next reach preserves the timing of the correction or integrates its effect over time.
+
+Present an error at two different times during the reach and, on a further condition, reverse its direction late in the movement. Record the full correction, the sustained force and the change on the next reach in the same participants. Fit two models at one onset, with the same error representation and noise model. A model that copies the correction with a fixed time shift predicts that moving the error will move the learned command in time. A model that integrates the correction predicts the size of learning from the accumulated signal even if its waveform changes. Test these predictions at the unused onset and reversal, first with visual displacement and then with a matched mechanical disturbance. Varying corrective demand at a matched perceived error can further test whether a common upstream signal drives both responses.
+
+\section{Perceptual calibration is itself a measurement model}
+Matching the error across those conditions requires knowing what displacement the participant felt. Gastrock et al. asked people to locate the hand after moving it themselves (active localization) and after the robot moved it (passive localization). The first report can draw on a prediction based on the motor command as well as sensory signals from the arm. How much independent information does a second measurement like this add? Let $I$ denote the contribution of a change in the perceived error to a local motor contrast, and $U$ the contribution of a change in updating. Let $C$ and $L$ denote the sensitivity of a localization report to each:
+\begin{align}\delta y&=I+U, &\delta\ell&=CI+LU.\label{eq:calibration}\end{align}
+If $C=L$, the report repeats the motor measurement on another scale. If calibration independently establishes different sensitivities, the two observations can separate the contributions. The next question is how to measure those sensitivities. \cite{external2020,hayashi2020}
+
+Mostafa and colleagues varied who generated the training movement. After robot-guided exposure to a visual--proprioceptive discrepancy, active and passive localization shifted by similar amounts. After self-generated training, the active shift was larger. \cite{mostafa2019} The contrast links the additional active shift to the training conditions that permit updating predicted sensory consequences. It leaves open how strongly each reporting procedure weights proprioception and movement-related prediction under hand visibility.
+
+
+
+Use separate calibration blocks with robot-guided discrepancy exposure and kinematically matched active reaches. Measure both reports and open-loop reaches in each block, including baseline and no-discrepancy trials. Estimate how each report changes across these contrasts and propagate the uncertainty to predictions of both reports and reaching in a reserved visibility condition. An effect of passive exposure on reaching belongs in the calibration. If the two calibration contrasts change the observables in proportional ways, even precise reports cannot separate the contributions (SM2).
+
+\section{Choosing an experiment by the restriction it tests}
+Calibration illustrates a design rule that also applies to retention: add the measurement for which the competing accounts make different predictions. Table~\ref{tab:rules} pairs each dispute with such a measurement and its controls. For retention, a single force cannot test a constraint across two actions, and a delay used for fitting cannot provide an independent prediction. Pilot measurements of repeatability indicate which unused delays could separate the predictions in practice.
+
+
+
+For acquisition versus expression, cross training and test cues and read the first probe before new error. Maintain matched sensory exposure, delay, speed, background EMG and probe compliance. Test-cue effects provide an expression contrast; retained training effects can include both learned state and persistent sensory change. For mechanics versus neural control, add latency-resolved force, EMG and independent impedance probes. These measurements have different inferential jobs, so the complete matrix battery is reserved for claims involving both sensory inputs and both control outputs. \cite{coin2021,franklin2003,unlearning2016}
+
+A proposed design earns its extra measurement when the alternatives separate at the observed noise level and lose that separation when the measurement is removed. This comparison requires optimizing each model on the same training observations. Before collecting a new delay series, we can apply the same reasoning to two existing human studies: which features of the force traces survive a change in the training conditions?
+
+
+
+\FloatBarrier
+
+\section{Which features predict behaviour in a second human study?}
+Franklin and Franklin measured both forces in two groups of 12 people. One group could see the deviation produced by the force field. The other group reached with that visual deviation withheld during adaptation. Both studies introduced the field abruptly or gradually. We compared four models: each force could contain one or two temporal components, and their rates could be common to both forces or specific to each. We fitted the models and chose their penalties in one study, predicted post-exposure behaviour in the other without refitting, then reversed the direction. This retrospective comparison tests transfer between studies. The proposed delay test would instead vary the interval after matched practice (Supplementary Methods SM3). \cite{franklin2021,franklin2023}
+
+Allowing two rates of change improved prediction chiefly for anticipatory compensation (Fig.~\ref{fig:six4}a,b). In models with rates common to both forces, adding the second component reduced joint standardized mean squared prediction error by 0.850 (95\% interval 0.472--1.296) from the visual-error study to the visual-clamp study and by 0.459 (0.292--0.627) in the reverse direction. Corrective force was harder to predict: its root mean squared error was about 1.8--2.0 N, and reusing a typical response from the corresponding phase of the source study gave comparable performance.
+
+The individual records show why it helps to inspect both forces (Fig.~\ref{fig:six4}c). In the same participant, compensation can change clearly across training blocks while corrective force varies substantially from block to block. A gain in their joint score can therefore tell us more about compensation than about how the two forces are related. To ask whether their rates are shared, we must compare the two models that both allow fast and slow change.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{Figure_4.pdf}
+\caption{Frozen predictions and individual force-field responses. a,b, Target-study means and participant SEM for abrupt exposure (12 participants per study). Curves show predictions frozen after fitting the visual-errors study and evaluated in the visual-clamp study. c, Each row is one target participant; each column is a 12-trial block. Rows stay aligned between abrupt and gradual schedules. Separate symmetric colour scales encode compensation (dimensionless) and corrective force (N, 180–230 ms).}\label{fig:six4}\end{figure}
+
+\Needspace{0.64\textheight}
+\section{Do the force records distinguish common from separate rates?}
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{Figure_5.pdf}
+\caption{Model recovery and held-out human behaviour. a, Rows are generating families and columns are recovered families. Each row contains 20 synthetic instances with resampled human residuals. C and S indicate common and separate rates; 1 and 2 denote the number of modes. Outlined cells show five misclassifications in each direction between the two-mode families. b, Points show paired differences in joint standardized MSE between separate-rate and common-rate two-mode models. Whiskers are target-participant bootstrap 95\% intervals conditional on source fits. Negative values favour separate rates. The illustration depicts the human reaching task; the measurements are behavioural.}\label{fig:six5}\end{figure}
+
+Comparison of these two models depended on the measurement window and on the penalty used in fitting (Fig.~\ref{fig:six5}b). In the primary feedback window, subtracting common-rate from separate-rate mean squared error gave $-0.040$ (95\% interval $[-0.075,-0.002]$) from visual errors to visual clamp and $-0.009$ ($[-0.027,0.008]$) in reverse. Negative values favour separate rates. In a second feedback window the first contrast changed sign. Without the fitting penalty, both intervals included zero. Thus the finding that a second component helps predict compensation generalizes better here than the ranking of common and separate rates. The supplementary atlas gives the scores for each outcome.
+
+
+
+How often would these measurements identify the model if its identity were known? We generated 20 new records from each family and added noise sampled from human residuals. Fitting abrupt exposure and testing gradual exposure recovered 41 of 80 labels (51.2\%; chance 25\%). The one-component common- and separate-rate families were recovered in 7/20 and 4/20 cases, respectively. Each two-component family was recovered in 15/20 cases. All five errors in each direction confused common with separate rates (Fig.~\ref{fig:six5}a). The ambiguity thus persists even when the generating model is known to be among the candidates. At the limit, distinct states with identical dynamics can produce identical forces.
+
+\Needspace{0.64\textheight}
+\section{What can a report of hand position add?}
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{Figure_6.pdf}
+\caption{Hand visibility and the composition of localization reports. The illustrations show occlusion and visibility during reaching and a proposed independent comparison of active and robot-guided localization. Below, each dot gives one participant’s active-minus-passive adaptation shift (90 people; group counts on the axis). Diamonds and whiskers show means and participant-bootstrap 95\% intervals. The hand-view minus control contrast is 1.52° (95\% interval −0.14° to 3.13°).}\label{fig:six6}\end{figure}
+
+If two mechanisms can produce the same forces, an independent measure of what the participant felt could narrow the alternatives. Does the available localization contrast supply that information? In the public data (Fig.~\ref{fig:six6}), the active-minus-passive localization shift averaged $-1.54^\circ$ in controls (participant-bootstrap 95\% interval $[-2.91,-0.12]$, $n=20$) and $-0.02^\circ$ with hand vision ($[-0.86,0.81]$, $n=29$). The direct hand-view minus control contrast was $1.52^\circ$ ($[-0.14,3.13]$). This interval includes both zero and a positive difference. Mostafa et al. varied who generated the training movement, whereas Gastrock et al. varied what the participant could see. The former manipulation supplies an independent way to calibrate the reports before predicting what the latter will change (Fig.~\ref{fig:six6}, upper right). \cite{mostafa2019,external2020}
+
+
+
+\FloatBarrier
+
+
+
+\section{What would move the explanation forward}
+The public force records point to the most informative next comparison. In both directions a second timescale helped predict preparation, while the evidence about shared rates varied with the force window and the fit. To isolate retention, hold the practice and test cues fixed and change the interval before the first probe. Choose an interval where the fitted accounts predict measurably different pairs of forces.
+
+At that interval, repeated errors by the common-rate model alongside accurate output-specific predictions would support different retention trajectories for the two actions. Accurate predictions from both would leave both explanations viable. To ask where those trajectories originate, vary visual and proprioceptive errors independently, then test both forces under a common cue. Distinct learning profiles for the two inputs together with transfer to both actions would support sensory-specific acquisition with shared access at output. Independent localization, mechanical measurements and matched probe exposure address the corresponding alternatives (Table~\ref{tab:rules}).
+
+A setting where the cause of change is known offers a further check on this logic. In robotic microassembly, one can alter camera calibration, contact mechanics or controller memory separately while matching placement accuracy. Measuring visual error, contact force and release together would test whether an observer could identify the intervention on a new part or surface. Such a test would evaluate the diagnostic procedure with a known answer. In the human experiment, its value lies in identifying which explanation of retention makes the better prediction.
+
+For the reaching participant, the decisive observation is easy to state. After the same practice and the same interval, how much force is applied in advance, and how much extra force follows an unexpected cursor jump? Asking each account to predict both quantities before they are measured turns a difference in forgetting into a test of how learning is used.
+
+\section{Transparency and reproducibility}
+The paired evidence records, frozen predictions, participant scores, model fits, exact counterexamples and executable scripts accompany this Perspective. Public data are secondary analyses of the cited studies. Target post-exposure observations were excluded from fitting and penalty selection. The analysis was developed after inspection of the broader archives and is retrospective. The accompanying recovery test uses newly drawn synthetic instances. OpenAI image generation contributed conceptual or apparatus illustrations to Figures 1, 2, 3, 5 and 6. The quantitative curves, component areas, heatmaps, recovery counts, participant observations and intervals in Figures 3–6 were plotted from the model outputs or human data. Language-model assistance supported literature organization, bilingual drafting and code preparation.
+\section{Data availability}
+This secondary analysis uses public human data from Franklin and Franklin (2021, 2023) and Gastrock et al. (2020). Source records and dataset identifiers are provided in the accompanying public\_data metadata. Processed block observations, participant localization estimates, model predictions and analysis summaries are included in the accompanying reproducibility package. \cite{franklin2021,franklin2023,external2020}
+\section{Code availability}
+The code and reproducibility package are available in the \href{https://github.com/WUJIAHAO-HKU/Shared-and-separable-motor-learning-reconciling-transfer-dissociation-and-error-attribution}{project repository}. The package contains the Python scripts for data extraction checks, temporal-model fitting, cross-study prediction, model recovery, calibration examples and quantitative figures. The README describes the workflow and dependencies; the release manifest records file hashes.
+\section{Author contributions}
+J.W. conceived the Perspective, performed the analyses and developed the code. J.W. and X.D. reviewed the literature and wrote the manuscript. L.Z. provided supervision.
+\section{Competing interests}
+The authors declare no competing interests.
+\section{Funding}
+No specific funding was received for this work.
+
+\begingroup\fontsize{8.5}{9.6}\selectfont\setlength{\parskip}{0pt}\setlength{\bibsep}{0pt}\bibliographystyle{unsrtnat}\bibliography{references}\endgroup\clearpage\begin{table}[!htbp]\small\caption{From established findings to the experimental increment of this synthesis. The first column credits prior contributions; the next columns state the joint interpretation and the comparison it motivates.}\label{tab:synthesis}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}\toprule
+\textbf{Established contribution} & \textbf{Joint interpretation} & \textbf{Experimental consequence}\\\midrule
+Sensory-specific memories combine at output (Hayashi et al.). & Separate acquisition can support transfer into several control outputs. & Cross sensory error channels with anticipatory and corrective readouts.\\[6pt]
+Adaptation contains interacting timescales (Smith et al.). & Fixed mixed readout can generate delay-dependent dissociation. & Predict both outputs at reserved delays; compare common and output-specific dynamics.\\[6pt]
+Context affects updating and expression (Heald et al.). & Transfer depends on both the training condition and the condition of measurement. & Cross training and test cues; use the first error-free probe at matched delay.\\[6pt]
+Active and passive localization sample different information (Gastrock et al.). & A report constrains input versus updating through its component loadings. & Calibrate report loadings independently and predict joint report-and-motor outcomes.\\[6pt]
+\bottomrule\end{tabularx}\end{table}\clearpage\small\begin{longtable}{p{.20\textwidth}p{.34\textwidth}p{.36\textwidth}}
+\caption{Evidence-derived choices of additional measurements. E numbers refer to experiments in the supplementary evidence atlas, which also gives controls and simulation boundaries.}\label{tab:rules}\\\toprule
+Dispute & Minimal addition & Outcome interpretation\\\midrule\endfirsthead\toprule
+Dispute & Minimal addition & Outcome interpretation\\\midrule\endhead\bottomrule\endfoot
+R1 Shared updating versus context-dependent expression\newline{\footnotesize E02--E04, E19} & Cross training and test cues; read the first probe before new error. & Test-cue effects identify expression; training effects persisting under a common test cue motivate updating/retention comparisons.\\[9pt]
+R2 Input changes versus updating with mixed report loadings\newline{\footnotesize E12, E15, E17, E24--E26, E32} & Calibrate both reports under passive discrepancy exposure and matched active training; reserve a visibility condition. & Distinct calibration sensitivities allow joint report-and-reach predictions to distinguish contributions; proportional sensitivities leave them unresolved.\\[9pt]
+R3 Fixed temporal copying versus integrated teaching signal\newline{\footnotesize E06--E07, E18} & Add two error-onset times and a late sign reversal; record full correction, holding and next-trial waveforms. & Timing displacement supports copying; preserved learning timing with tonic-amplitude prediction supports integration.\\[9pt]
+R4 Neural gain versus impedance\newline{\footnotesize E08--E10} & Add background EMG and multidirectional small mechanical perturbations, resolved by latency. & A stiffness change explains a mechanical contribution; residual response structure at matched mechanics constrains neural control.\\[9pt]
+R5 Different acquisition versus different retention or probe-induced learning\newline{\footnotesize E04, E11, E20, E31} & Match the interval movements and final probe; separately vary movement context at fixed time and count. & Loss that follows the intervening context implicates context-dependent retention. First probes avoid changes from earlier probes.\\[9pt]
+R6 Common temporal modes with mixed readout versus output-specific modes\newline{\footnotesize E01--E03, E17, E28, E30, E31} & Fit both outputs at selected delays and freeze the common-rate and output-specific fits. Test independent first probes at prespecified unused delays. & Systematic common-rate misses with accurate output-specific predictions distinguish retention trajectories. Overlap leaves both accounts viable.\\[9pt]
+R7 Mechanistic sharing versus statistical stabilization\newline{\footnotesize E21} & Match effective regularization, optimize all competitors and evaluate recovery across realistic and near-equivalent instances. & Prediction advantage establishes predictive utility; mechanism selection additionally requires distinguishable intervention predictions and reliable recovery.\\[9pt]
+R8 Task-error interaction versus strategic addition and attentional modulation\newline{\footnotesize E22--E23, E27} & Cross task error with fixed cursor error, target flicker and instruction; collect matched aim reports plus immediate no-feedback aftereffects. & A residual task-error slope after aim and attention controls supports interaction; instruction-sensitive improvement with stable implicit aftereffects supports strategic addition.\\[9pt]
+\end{longtable}\normalsize\end{document}

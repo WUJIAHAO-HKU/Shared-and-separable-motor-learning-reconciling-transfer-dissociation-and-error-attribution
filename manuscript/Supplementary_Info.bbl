@@ -1,0 +1,244 @@
+\begin{thebibliography}{32}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Wagner and Smith(2008)]{wagner2008}
+Mark~J. Wagner and Maurice~A. Smith.
+\newblock {Shared Internal Models for Feedforward and Feedback Control}.
+\newblock \emph{The Journal of Neuroscience}, 28:\penalty0 10663--10673, 2008.
+\newblock \doi{10.1523/JNEUROSCI.5479-07.2008}.
+\newblock URL \url{https://doi.org/10.1523/JNEUROSCI.5479-07.2008}.
+
+\bibitem[Maeda et~al.(2018)Maeda, Cluff, Gribble, and Pruszynski]{maeda2018}
+Rodrigo~S. Maeda, Tyler Cluff, Paul~L. Gribble, and J.~Andrew Pruszynski.
+\newblock {Feedforward and Feedback Control Share an Internal Model of the
+  Arm's Dynamics}.
+\newblock \emph{The Journal of Neuroscience}, 38:\penalty0 10505--10514, 2018.
+\newblock \doi{10.1523/JNEUROSCI.1709-18.2018}.
+
+\bibitem[Maeda et~al.(2020)Maeda, Gribble, and Pruszynski]{maeda2020}
+Rodrigo~S. Maeda, Paul~L. Gribble, and J.~Andrew Pruszynski.
+\newblock {Learning New Feedforward Motor Commands Based on Feedback
+  Responses}.
+\newblock \emph{Current Biology}, 30:\penalty0 1941--1948.e3, 2020.
+\newblock \doi{10.1016/j.cub.2020.03.005}.
+
+\bibitem[Yousif and Diedrichsen(2012)]{yousif2012}
+Nada Yousif and Jörn Diedrichsen.
+\newblock {Structural learning in feedforward and feedback control}.
+\newblock \emph{Journal of Neurophysiology}, 108:\penalty0 2373--2382, 2012.
+\newblock \doi{10.1152/jn.00315.2012}.
+
+\bibitem[Kasuga et~al.(2015)Kasuga, Telgen, Ushiba, Nozaki, and
+  Diedrichsen]{kasuga2015}
+Shoko Kasuga, Sebastian Telgen, Junichi Ushiba, Daichi Nozaki, and Jörn
+  Diedrichsen.
+\newblock {Learning feedback and feedforward control in a mirror-reversed
+  visual environment}.
+\newblock \emph{Journal of Neurophysiology}, 114:\penalty0 2187--2193, 2015.
+\newblock \doi{10.1152/jn.00096.2015}.
+
+\bibitem[Albert and Shadmehr(2016)]{albert2016}
+Scott~T. Albert and Reza Shadmehr.
+\newblock {The Neural Feedback Response to Error As a Teaching Signal for the
+  Motor Learning System}.
+\newblock \emph{The Journal of Neuroscience}, 36:\penalty0 4832--4845, 2016.
+\newblock \doi{10.1523/JNEUROSCI.0159-16.2016}.
+
+\bibitem[Makino et~al.(2026)Makino, Kobayashi, and Nozaki]{makino2026}
+Yuto Makino, Toshiki Kobayashi, and Daichi Nozaki.
+\newblock {Tonic feedback motor commands predict visuomotor learning}.
+\newblock \emph{eLife Reviewed Preprint, version 1 (29 June 2026)}, 2026.
+\newblock \doi{10.7554/eLife.111537.1}.
+
+\bibitem[Cluff and Scott(2013)]{cluff2013}
+Tyler Cluff and Stephen~H. Scott.
+\newblock {Rapid Feedback Responses Correlate with Reach Adaptation and
+  Properties of Novel Upper Limb Loads}.
+\newblock \emph{The Journal of Neuroscience}, 33:\penalty0 15903--15914, 2013.
+\newblock \doi{10.1523/JNEUROSCI.0263-13.2013}.
+\newblock URL \url{https://doi.org/10.1523/JNEUROSCI.0263-13.2013}.
+
+\bibitem[Franklin et~al.(2003)Franklin, Osu, Burdet, Kawato, and
+  Milner]{franklin2003}
+David~W. Franklin, Rieko Osu, Etienne Burdet, Mitsuo Kawato, and Theodore~E.
+  Milner.
+\newblock {Adaptation to Stable and Unstable Dynamics Achieved By Combined
+  Impedance Control and Inverse Dynamics Model}.
+\newblock \emph{Journal of Neurophysiology}, 90:\penalty0 3270--3282, 2003.
+\newblock \doi{10.1152/jn.01112.2002}.
+\newblock URL \url{https://doi.org/10.1152/jn.01112.2002}.
+
+\bibitem[Franklin and Franklin(2023)]{franklin2023}
+Sae Franklin and David~W. Franklin.
+\newblock {Visuomotor feedback tuning in the absence of visual error
+  information}.
+\newblock \emph{Neurons, Behavior, Data analysis, and Theory}, 2023.
+\newblock \doi{10.51628/001c.91252}.
+\newblock URL \url{https://doi.org/10.51628/001c.91252}.
+
+\bibitem[Crevecoeur et~al.(2020)Crevecoeur, Mathew, Bastin, and
+  Lefèvre]{crevecoeur2020}
+Frédéric Crevecoeur, James Mathew, Marie Bastin, and Philippe Lefèvre.
+\newblock {Feedback Adaptation to Unpredictable Force Fields in 250 ms}.
+\newblock \emph{eneuro}, 7:\penalty0 ENEURO.0400--19.2020, 2020.
+\newblock \doi{10.1523/ENEURO.0400-19.2020}.
+
+\bibitem[Izawa and Shadmehr(2011)]{izawa2011}
+Jun Izawa and Reza Shadmehr.
+\newblock {Learning from Sensory and Reward Prediction Errors during Motor
+  Adaptation}.
+\newblock \emph{PLoS Computational Biology}, 7:\penalty0 e1002012, 2011.
+\newblock \doi{10.1371/journal.pcbi.1002012}.
+\newblock URL \url{https://doi.org/10.1371/journal.pcbi.1002012}.
+
+\bibitem[Berniker and Kording(2008)]{berniker2008}
+Max Berniker and Konrad Kording.
+\newblock {Estimating the sources of motor errors for adaptation and
+  generalization}.
+\newblock \emph{Nature Neuroscience}, 11:\penalty0 1454--1461, 2008.
+\newblock \doi{10.1038/nn.2229}.
+
+\bibitem[Wei and Körding(2009)]{wei2009}
+Kunlin Wei and Konrad Körding.
+\newblock {Relevance of Error: What Drives Motor Adaptation?}
+\newblock \emph{Journal of Neurophysiology}, 101:\penalty0 655--664, 2009.
+\newblock \doi{10.1152/jn.90545.2008}.
+
+\bibitem[Gastrock et~al.(2020)Gastrock, Modchalingam, ’t Hart, and
+  Henriques]{external2020}
+Raphael~Q. Gastrock, Shanaathanan Modchalingam, Bernard~Marius ’t Hart, and
+  Denise Y.~P. Henriques.
+\newblock {External error attribution dampens efferent-based predictions but
+  not proprioceptive changes in hand localization}.
+\newblock \emph{Scientific Reports}, 10, 2020.
+\newblock \doi{10.1038/s41598-020-76940-3}.
+
+\bibitem[Kim et~al.(2025)Kim, Chua, and Hu]{piece2025}
+Hyosub~E. Kim, Romeo Chua, and Davin Hu.
+\newblock {Causal inference, prediction and state estimation in sensorimotor
+  learning}.
+\newblock \emph{Proceedings of the Royal Society B: Biological Sciences}, 292,
+  2025.
+\newblock \doi{10.1098/rspb.2025.1320}.
+
+\bibitem[Hayashi et~al.(2020)Hayashi, Kato, and Nozaki]{hayashi2020}
+Takuji Hayashi, Yutaro Kato, and Daichi Nozaki.
+\newblock {Divisively Normalized Integration of Multisensory Error Information
+  Develops Motor Memories Specific to Vision and Proprioception}.
+\newblock \emph{The Journal of Neuroscience}, 40:\penalty0 1560--1570, 2020.
+\newblock \doi{10.1523/JNEUROSCI.1745-19.2019}.
+
+\bibitem[Hoffmann and Crevecoeur(2023)]{hoffmann2023}
+Anne~H. Hoffmann and Frédéric Crevecoeur.
+\newblock {Task Instructions and the Need for Feedback Correction Influence the
+  Contribution of Visual Errors to Reach Adaptation}.
+\newblock \emph{eneuro}, 10:\penalty0 ENEURO.0068--23.2023, 2023.
+\newblock \doi{10.1523/ENEURO.0068-23.2023}.
+
+\bibitem[Heald et~al.(2021)Heald, Lengyel, and Wolpert]{coin2021}
+James~B. Heald, Máté Lengyel, and Daniel~M. Wolpert.
+\newblock {Contextual inference underlies the learning of sensorimotor
+  repertoires}.
+\newblock \emph{Nature}, 600:\penalty0 489--493, 2021.
+\newblock \doi{10.1038/s41586-021-04129-3}.
+
+\bibitem[Lago-Rodriguez and Miall(2016)]{unlearning2016}
+Angel Lago-Rodriguez and R.~Chris Miall.
+\newblock {Online Visual Feedback during Error-Free Channel Trials Leads to
+  Active Unlearning of Movement Dynamics: Evidence for Adaptation to Trajectory
+  Prediction Errors}.
+\newblock \emph{Frontiers in Human Neuroscience}, 10, 2016.
+\newblock \doi{10.3389/fnhum.2016.00472}.
+
+\bibitem[Feulner et~al.(2025)Feulner, Perich, Miller, Clopath, and
+  Gallego]{feulner2025}
+Barbara Feulner, Matthew~G. Perich, Lee~E. Miller, Claudia Clopath, and Juan~A.
+  Gallego.
+\newblock {A neural implementation model of feedback-based motor learning}.
+\newblock \emph{Nature Communications}, 16:\penalty0 1805, 2025.
+\newblock \doi{10.1038/s41467-024-54738-5}.
+\newblock URL \url{https://doi.org/10.1038/s41467-024-54738-5}.
+
+\bibitem[Tsay et~al.(2022{\natexlab{a}})Tsay, Haith, Ivry, and Kim]{tsay2022}
+Jonathan~S. Tsay, Adrian~M. Haith, Richard~B. Ivry, and Hyosub~E. Kim.
+\newblock {Interactions between sensory prediction error and task error during
+  implicit motor learning}.
+\newblock \emph{PLOS Computational Biology}, 18:\penalty0 e1010005,
+  2022{\natexlab{a}}.
+\newblock \doi{10.1371/journal.pcbi.1010005}.
+
+\bibitem[Oza et~al.(2024)Oza, Kumar, Sharma, and Mutha]{oza2024}
+Anushka Oza, Adarsh Kumar, Apoorva Sharma, and Pratik~K. Mutha.
+\newblock {Limb-related sensory prediction errors and task-related performance
+  errors facilitate human sensorimotor learning through separate mechanisms}.
+\newblock \emph{PLOS Biology}, 22:\penalty0 e3002703, 2024.
+\newblock \doi{10.1371/journal.pbio.3002703}.
+
+\bibitem[Hewitson et~al.(2023)Hewitson, Kaplan, and Crossley]{uncertain2023}
+Christopher~L. Hewitson, David~M. Kaplan, and Matthew~J. Crossley.
+\newblock {Error-independent effect of sensory uncertainty on motor learning
+  when both feedforward and feedback control processes are engaged}.
+\newblock \emph{PLOS Computational Biology}, 19:\penalty0 e1010526, 2023.
+\newblock \doi{10.1371/journal.pcbi.1010526}.
+
+\bibitem[Tsay et~al.(2022{\natexlab{b}})Tsay, Kim, Haith, and Ivry]{premo2022}
+Jonathan~S Tsay, Hyosub Kim, Adrian~M Haith, and Richard~B Ivry.
+\newblock {Understanding implicit sensorimotor adaptation as a process of
+  proprioceptive re-alignment}.
+\newblock \emph{eLife}, 11, 2022{\natexlab{b}}.
+\newblock \doi{10.7554/eLife.76639}.
+
+\bibitem[Zhang et~al.(2026)Zhang, Wu, and Wei]{percept2026}
+Xiaoyue Zhang, Wencheng Wu, and Kunlin Wei.
+\newblock {Perceptual prediction error supports implicit process in motor
+  learning}.
+\newblock \emph{PLOS Computational Biology}, 22:\penalty0 e1014196, 2026.
+\newblock \doi{10.1371/journal.pcbi.1014196}.
+
+\bibitem[Liddy et~al.(2026)Liddy, O’Bryan, Daskalopoulos, and
+  Song]{attention2026}
+Joshua Liddy, Sean~R. O’Bryan, Alexander Daskalopoulos, and Joo-Hyun Song.
+\newblock {Automatic, But Not Autonomous: Implicit Adaptation Is Modulated by
+  Goal-Directed Attentional Demands}.
+\newblock \emph{eneuro}, 13:\penalty0 ENEURO.0243--25.2026, 2026.
+\newblock \doi{10.1523/ENEURO.0243-25.2026}.
+
+\bibitem[Smith et~al.(2006)Smith, Ghazizadeh, and Shadmehr]{smith2006}
+Maurice~A Smith, Ali Ghazizadeh, and Reza Shadmehr.
+\newblock {Interacting Adaptive Processes with Different Timescales Underlie
+  Short-Term Motor Learning}.
+\newblock \emph{PLoS Biology}, 4:\penalty0 e179, 2006.
+\newblock \doi{10.1371/journal.pbio.0040179}.
+\newblock URL \url{https://doi.org/10.1371/journal.pbio.0040179}.
+
+\bibitem[Franklin and Franklin(2021)]{franklin2021}
+Sae Franklin and David~W. Franklin.
+\newblock {Feedback Gains modulate with Motor Memory Uncertainty}.
+\newblock \emph{Neurons, Behavior, Data analysis, and Theory}, 5, 2021.
+\newblock \doi{10.51628/001c.22336}.
+
+\bibitem[Coltman and Gribble(2020)]{coltman2020}
+Susan~K. Coltman and Paul~L. Gribble.
+\newblock Time course of changes in the long-latency feedback response
+  parallels the fast process of short-term motor adaptation.
+\newblock \emph{Journal of Neurophysiology}, 124:\penalty0 388--399, 2020.
+\newblock \doi{10.1152/jn.00286.2020}.
+
+\bibitem[Ingram et~al.(2013)Ingram, Flanagan, and Wolpert]{ingram2013}
+James~N. Ingram, J.~Randall Flanagan, and Daniel~M. Wolpert.
+\newblock Context-dependent decay of motor memories during skill acquisition.
+\newblock \emph{Current Biology}, 23:\penalty0 1107--1112, 2013.
+\newblock \doi{10.1016/j.cub.2013.04.079}.
+
+\bibitem[Mostafa et~al.(2019)Mostafa, {'t Hart}, and Henriques]{mostafa2019}
+Ahmed~A. Mostafa, Bernard~Marius {'t Hart}, and Denise Y.~P. Henriques.
+\newblock Motor learning without moving: Proprioceptive and predictive hand
+  localization after passive visuoproprioceptive discrepancy training.
+\newblock \emph{PLOS ONE}, 14:\penalty0 e0221861, 2019.
+\newblock \doi{10.1371/journal.pone.0221861}.
+
+\end{thebibliography}

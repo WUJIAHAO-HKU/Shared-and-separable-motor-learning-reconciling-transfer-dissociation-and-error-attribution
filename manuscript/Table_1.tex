@@ -1,0 +1,35 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,headheight=15pt]{geometry}
+\usepackage{fontspec}
+\usepackage{float,needspace}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{TeX Gyre Heros}}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,tabularx,longtable,caption,xcolor,fancyhdr,enumitem,placeins}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=teal!55!black,citecolor=teal!55!black,urlcolor=teal!55!black]{hyperref}
+\definecolor{navy}{HTML}{193447}
+\definecolor{pale}{HTML}{EDF4F5}
+\usepackage{titlesec}
+\titleformat{\section}{\large\sffamily\bfseries\color{navy}}{}{0em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\raggedbottom
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\renewcommand{\topfraction}{.95}\renewcommand{\bottomfraction}{.85}\renewcommand{\textfraction}{.05}\renewcommand{\floatpagefraction}{.75}
+\renewcommand{\arraystretch}{1.16}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily EVIDENCE TO EXPERIMENT}\fancyhead[R]{\small\sffamily 18 November 2026}\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\graphicspath{{figures/}}
+
+\pagestyle{empty}\begin{document}\setcounter{table}{0}
+\begin{table}[!htbp]\small\caption{From established findings to the experimental increment of this synthesis. The first column credits prior contributions; the next columns state the joint interpretation and the comparison it motivates.}\label{tab:synthesis}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}\toprule
+\textbf{Established contribution} & \textbf{Joint interpretation} & \textbf{Experimental consequence}\\\midrule
+Sensory-specific memories combine at output (Hayashi et al.). & Separate acquisition can support transfer into several control outputs. & Cross sensory error channels with anticipatory and corrective readouts.\\[6pt]
+Adaptation contains interacting timescales (Smith et al.). & Fixed mixed readout can generate delay-dependent dissociation. & Predict both outputs at reserved delays; compare common and output-specific dynamics.\\[6pt]
+Context affects updating and expression (Heald et al.). & Transfer depends on both the training condition and the condition of measurement. & Cross training and test cues; use the first error-free probe at matched delay.\\[6pt]
+Active and passive localization sample different information (Gastrock et al.). & A report constrains input versus updating through its component loadings. & Calibrate report loadings independently and predict joint report-and-motor outcomes.\\[6pt]
+\bottomrule\end{tabularx}\end{table}
+\end{document}

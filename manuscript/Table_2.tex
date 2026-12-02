@@ -1,0 +1,41 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,headheight=15pt]{geometry}
+\usepackage{fontspec}
+\usepackage{float,needspace}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{TeX Gyre Heros}}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,tabularx,longtable,caption,xcolor,fancyhdr,enumitem,placeins}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=teal!55!black,citecolor=teal!55!black,urlcolor=teal!55!black]{hyperref}
+\definecolor{navy}{HTML}{193447}
+\definecolor{pale}{HTML}{EDF4F5}
+\usepackage{titlesec}
+\titleformat{\section}{\large\sffamily\bfseries\color{navy}}{}{0em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\raggedbottom
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000\clubpenalty=10000
+\renewcommand{\topfraction}{.95}\renewcommand{\bottomfraction}{.85}\renewcommand{\textfraction}{.05}\renewcommand{\floatpagefraction}{.75}
+\renewcommand{\arraystretch}{1.16}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily EVIDENCE TO EXPERIMENT}\fancyhead[R]{\small\sffamily 18 November 2026}\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\graphicspath{{figures/}}
+
+\pagestyle{empty}\begin{document}\setcounter{table}{1}
+\small
+\begin{longtable}{p{.20\textwidth}p{.34\textwidth}p{.36\textwidth}}
+\caption{Evidence-derived choices of additional measurements. E numbers refer to experiments in the supplementary evidence atlas, which also gives controls and simulation boundaries.}\label{tab:rules}\\\toprule
+Dispute & Minimal addition & Outcome interpretation\\\midrule\endfirsthead\toprule
+Dispute & Minimal addition & Outcome interpretation\\\midrule\endhead\bottomrule\endfoot
+R1 Shared updating versus context-dependent expression\newline{\footnotesize E02--E04, E19} & Cross training and test cues; read the first probe before new error. & Test-cue effects identify expression; training effects persisting under a common test cue motivate updating/retention comparisons.\\[9pt]
+R2 Input changes versus updating with mixed report loadings\newline{\footnotesize E12, E15, E17, E24--E26, E32} & Calibrate both reports under passive discrepancy exposure and matched active training; reserve a visibility condition. & Distinct calibration sensitivities allow joint report-and-reach predictions to distinguish contributions; proportional sensitivities leave them unresolved.\\[9pt]
+R3 Fixed temporal copying versus integrated teaching signal\newline{\footnotesize E06--E07, E18} & Add two error-onset times and a late sign reversal; record full correction, holding and next-trial waveforms. & Timing displacement supports copying; preserved learning timing with tonic-amplitude prediction supports integration.\\[9pt]
+R4 Neural gain versus impedance\newline{\footnotesize E08--E10} & Add background EMG and multidirectional small mechanical perturbations, resolved by latency. & A stiffness change explains a mechanical contribution; residual response structure at matched mechanics constrains neural control.\\[9pt]
+R5 Different acquisition versus different retention or probe-induced learning\newline{\footnotesize E04, E11, E20, E31} & Match the interval movements and final probe; separately vary movement context at fixed time and count. & Loss that follows the intervening context implicates context-dependent retention. First probes avoid changes from earlier probes.\\[9pt]
+R6 Common temporal modes with mixed readout versus output-specific modes\newline{\footnotesize E01--E03, E17, E28, E30, E31} & Fit both outputs at selected delays and freeze the common-rate and output-specific fits. Test independent first probes at prespecified unused delays. & Systematic common-rate misses with accurate output-specific predictions distinguish retention trajectories. Overlap leaves both accounts viable.\\[9pt]
+R7 Mechanistic sharing versus statistical stabilization\newline{\footnotesize E21} & Match effective regularization, optimize all competitors and evaluate recovery across realistic and near-equivalent instances. & Prediction advantage establishes predictive utility; mechanism selection additionally requires distinguishable intervention predictions and reliable recovery.\\[9pt]
+R8 Task-error interaction versus strategic addition and attentional modulation\newline{\footnotesize E22--E23, E27} & Cross task error with fixed cursor error, target flicker and instruction; collect matched aim reports plus immediate no-feedback aftereffects. & A residual task-error slope after aim and attention controls supports interaction; instruction-sensitive improvement with stable implicit aftereffects supports strategic addition.\\[9pt]
+\end{longtable}
+\end{document}
